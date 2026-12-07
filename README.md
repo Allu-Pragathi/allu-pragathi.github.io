@@ -1,30 +1,74 @@
-# Allu Pragathi — Data Analyst Portfolio
+# Allu Pragathi | Data Analyst Portfolio
 
-A responsive GitHub Pages-ready portfolio built from the résumé and public GitHub projects. The visual direction is an original editorial dashboard style inspired by the Ruban Kumar reference: dark ink, warm accent, data-led project covers, site-wide 3D background layers, subtle 3D card tilt, and a light-theme option.
+Data Analyst focused on **SQL, Python, Power BI and Excel**. I work from clean, well-defined data to useful dashboards and clear findings that support better decisions.
 
-The hero showcase has three slides: profile and B.Tech education, three real GitHub project dashboards, and brief certificate highlights. Hovering over it advances one slide every 4.2 seconds and loops back to the start; moving the pointer away pauses it. Visitors can also use the arrow buttons, slide numbers, or left/right keyboard arrows. Autoplay is disabled for reduced-motion preferences.
+**[View the live portfolio →](https://allu-pragathi.github.io/)** · [GitHub profile](https://github.com/Allu-Pragathi) · [LinkedIn](https://www.linkedin.com/in/allu-pragathi-0a3362259/)
 
-## Files
+## Featured projects
 
-- `index.html` — portfolio content and project links
-- `styles.css` — layout, theme, visualizations, and responsive styling
-- `project-media.css` — layout for actual dashboard PNGs from the linked GitHub repositories
-- `script.js` — theme switch, project filters, menu, reveal motion, and scroll progress
-- `assets/Data_Resume.pdf` — résumé download linked from the page
+### E-commerce Sales & Delivery Analytics
 
-Featured project screenshots load from the PNGs committed in the public Olist, ride-hailing review, and IPL repositories, so the portfolio shows the real report work rather than mock dashboard artwork.
+[Project repository](https://github.com/Allu-Pragathi/ecommerce-sales-delivery-analytics) · Python · SQL · SQLite · Excel · Power BI
 
-The Google Data Analytics Professional Certificate and upGrad Campus Data Science with ML program are shown from user-provided certificate scans and link to their verification pages. The Udemy SQL course card uses the certificate image on its public certificate page and links to verification.
+Analyzed the Olist marketplace dataset to connect sales, orders, delivery, product, and review tables and explore marketplace performance.
 
-## Preview locally
+- **R$13.22M** in delivered item sales across **96,478 delivered orders**
+- **8.11%** of orders were delivered late
+- Average review scores were **2.57/5** for late deliveries and **4.30/5** for on-time deliveries. This is a descriptive relationship in the dataset, not evidence that delivery timing alone caused the score difference.
 
-Open `index.html` in a browser. No build step is needed. Google Fonts are loaded online when available; local system fonts are used as fallbacks.
+![Olist e-commerce executive dashboard](https://raw.githubusercontent.com/Allu-Pragathi/ecommerce-sales-delivery-analytics/main/outputs/charts/executive_dashboard.png)
 
-## Publish with GitHub Pages
+### Customer Reviews & Ratings Analysis
 
-1. Create a repository named `Allu-Pragathi.github.io` (or use a different repository and Pages URL).
-2. Upload the contents of this folder to the repository root.
-3. In **Settings → Pages**, publish from the `main` branch and `/ (root)`.
-4. Wait for GitHub Pages to finish its first deployment, then open the URL shown in Pages settings.
+[Project repository](https://github.com/Allu-Pragathi/ride-hailing-customer-analysis) · Python · pandas · Statistics
 
-Before publishing, review the résumé PDF included in `assets/` and decide whether you want its phone number and location public. The web page itself uses email, LinkedIn, and GitHub contact links.
+Compared **1,338 public app reviews** for Gojek, Grab, and Maxim, examining ratings, sentiment labels, and recurring themes in low-rated reviews. The project uses sample sizes, confidence intervals, and statistical tests to make comparisons more careful. Because reviews are self-selected, results describe this review sample rather than all app users.
+
+![Ride-hailing customer review scorecards](https://raw.githubusercontent.com/Allu-Pragathi/ride-hailing-customer-analysis/main/outputs/powerbi/previews/02_app_scorecards.png)
+
+### IPL Performance Analysis Hub
+
+[Project repository](https://github.com/Allu-Pragathi/Ipl-smart-analytics-hub) · MySQL · Advanced SQL · Power BI
+
+Prepared match and delivery data, built reusable SQL views, and created four Power BI reports covering seasons, batting, bowling, and teams and venues. KPI definitions document how extras, ties, no-results, and credited wickets are handled.
+
+![IPL season overview dashboard](https://raw.githubusercontent.com/Allu-Pragathi/Ipl-smart-analytics-hub/main/Screen%20Shots/Season_Overview.png)
+
+### More analysis
+
+- [FinTech Sentiment Explorer](https://github.com/Allu-Pragathi/FinTech_Sentiment_Analysis) — interactive review dashboard with app and version filters.
+- [IMDb Movies Analysis](https://github.com/Allu-Pragathi/IMDB-Movie-Dataset-Analysis) — exploratory analysis of movie budgets, revenue, genres, ratings, and more.
+- [Crime Data Exploration](https://github.com/Allu-Pragathi/Analyzing-the-Crime-Ratio) — exploratory analysis of recorded cases from 2001–2021; counts are descriptive, not population-adjusted rates.
+
+## About the portfolio
+
+The site presents my profile and B.Tech education, project dashboards, certificates, and contact links. It includes a three-slide project showcase, responsive layouts, a light-theme option, and subtle 3D styling. The project visuals are real dashboard images from the linked repositories.
+
+**Built with:** HTML · CSS · JavaScript · GitHub Pages
+
+## Certificates
+
+- [Google Data Analytics Professional Certificate — Coursera](https://www.coursera.org/account/accomplishments/professional-cert/UDH476UD4Z65)
+- [Learn SQL with 100 Coding Exercises — Udemy](https://www.udemy.com/certificate/UC-04a8a621-38f5-4998-a3de-24b625a81832/)
+- [Data Science with ML — upGrad Campus](https://upgradcampus.certificate.givemycertificate.com/c/cccaa346-40f0-4303-bfe6-8d9a58a7fc33)
+
+## Run locally
+
+No build tools are required. Clone the repository and open `index.html` in a browser:
+
+```bash
+git clone https://github.com/Allu-Pragathi/allu-pragathi.github.io.git
+cd allu-pragathi.github.io
+```
+
+Google Fonts load when an internet connection is available; system fonts are used as fallbacks.
+
+## Deployment
+
+The live site is published with GitHub Pages from the `main` branch and repository root.
+
+## Contact
+
+- **Email:** [allupragathi@gmail.com](mailto:allupragathi@gmail.com)
+- **LinkedIn:** [Allu Pragathi](https://www.linkedin.com/in/allu-pragathi-0a3362259/)
+- **GitHub:** [Allu-Pragathi](https://github.com/Allu-Pragathi)
